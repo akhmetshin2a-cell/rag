@@ -1,0 +1,29 @@
+{
+  "01_study_question": {
+    "summary": "The user wants to review for a quiz in 90 minutes, spending 30 minutes on notes, 45 minutes on practice questions, and 15 minutes on checking mistakes.",
+    "key_points": [
+      "30 minutes for notes",
+      "45 minutes for practice questions",
+      "15 minutes for checking mistakes"
+    ],
+    "helpful_response": "You should spend 30 minutes reviewing your notes, 45 minutes doing practice questions, and 15 minutes checking your mistakes. This will help you cover all the necessary areas for the quiz."
+  },
+  "02_meeting_notes": {
+    "summary": "Команда решила перенести выпуск отчёта со среды на пятницу. Мария собирает данные к четвергу, а Игорь проверяет формулы перед отправкой. Отчёт должен отдельно отметить пропуски в данных за октябрь.",
+    "key_points": [
+      "Отчёт будет выпускаться на пятницу",
+      "Мария собирает данные к четвергу",
+      "Игорь проверяет формулы перед отправкой"
+    ],
+    "helpful_response": "Проверьте формулы перед отправкой отчёта."
+  },
+  "03_support_request": {
+    "summary": "Пользователь сменил почту в профиле сайта и ждет подтверждения. Входящие и спам писем не обнаружены за 20 минут. В профиле есть кнопка повторного отправки письма.",
+    "key_points": [
+      "Пользователь сменил почту",
+      "Ждет подтверждения",
+      "Входящие и спам писем не обнаружены"
+    ],
+    "helpful_response": "Попробуйте отправить письмо повторно через кнопку в профиле."
+  }
+}
